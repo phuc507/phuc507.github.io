@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ĐIỀN 1: Trần Hồng Phúc -->
+  <title>Giới thiệu - Trần Hồng Phúc</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; background: #f2f5f9; color: #222; }
+    header { background: #1d4e89; color: white; text-align: center; padding: 24px 16px; }
+    header img { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 4px solid white; }
+    main { max-width: 700px; margin: auto; padding: 16px; }
+    section { background: white; padding: 16px; margin-bottom: 16px; border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    input, textarea, button { width: 100%; padding: 10px; margin: 6px 0; font-size: 16px; }
+    button { background: #1d4e89; color: white; border: 0; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- ĐIỀN 2: tải ảnh của bạn lên, đặt tên đúng là avatar.jpg -->
+    <img src="avatar.jpg" alt="Ảnh chân dung của Trần Hồng Phúc">
+    <!-- ĐIỀN 3: họ tên, ngành, trường -->
+    <h1>Trần Hồng Phúc</h1>
+    <p>Sinh viên ngành Công nghệ thông tin - Trường đại học giao thông vận tải</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Về tôi</h2>
+      <!-- ĐIỀN 4: 2-3 câu về bản thân -->
+      <p>Xin chào, tôi là Trần Hồng Phúc, đến từ Hải Phòng. Tôi chọn ngành này vì tôi thấy nó phù hợp với sở thích của bản thân. Mục tiêu của tôi là nắm vững kiến thức, rèn luyện kĩ năng và tìm được công việc phù hợp sau khi ra trường..</p>
+    </section>
+
+    <section>
+      <h2>Sở thích</h2>
+      <!-- ĐIỀN 5: 3 sở thích -->
+      <ul>
+        <li>Chơi thể thao</li>
+        <li>Nghe nhạc</li>
+        <li>Chơi game cùng bạn bè</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Kỹ năng</h2>
+      <!-- ĐIỀN 6: kỹ năng và mức độ -->
+      <table>
+        <tr><th>Kỹ năng</th><th>Mức độ</th></tr>
+        <tr><td>HTML và CSS</td><td>Mới học</td></tr>
+        <tr><td>Làm việc nhóm</td><td>Khá</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Liên kết</h2>
+      <!-- ĐIỀN 7: thay đường link Facebook của bạn (hoặc link khác) -->
+      <p><a href="https://facebook.com/TEN_CUA_BAN" target="_blank">Facebook của tôi</a></p>
+    </section>
+
+    <section>
+      <h2>Liên hệ</h2>
+      <!-- ĐIỀN 8: thay EMAIL_CUA_BAN@gmail.com -->
+      <form action="mailto:EMAIL_CUA_BAN@gmail.com" method="post" enctype="text/plain">
+        <label for="ten">Họ tên</label>
+        <input type="text" id="ten" name="ten" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="noidung">Nội dung</label>
+        <textarea id="noidung" name="noidung" rows="4" required></textarea>
+        <button type="submit">Gửi</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
